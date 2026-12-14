@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+*.mp3
+*.pcm
+config.env
+.env
+.DS_Store
